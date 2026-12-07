@@ -60,6 +60,12 @@ Start with small plots. Grow toward huge rolling fields later. Wheat must be GPU
 ### Fishing (proposed rules)
 Cozy, not stressful: no snapping lines or fish escaping. Cast, wait for a gentle bite cue, then a short, readable reel-in. Good timing gives a better catch, never a failed one.
 
+### Day/night cycle
+- **One in-game day = 25 real minutes.** Daytime is slightly longer than darkness.
+- Proposed split: about 13 min daylight, 2 min dusk, 8 min night, 2 min dawn.
+- So 7 days ≈ 3 hours of play, and a 1-day starter plot ≈ one harvest-and-bake session.
+- Night should be cozy and playable, not a punishment: lanterns, fireflies, a warm-lit kitchen, and possibly night-only fish or forage.
+
 ### Mini-game rules
 Every mini-game (bread making and anything added later) follows these rules:
 1. **Readable from the object.** A real medieval action with an obvious motion, never an abstract puzzle.
@@ -77,6 +83,5 @@ Every mini-game (bread making and anything added later) follows these rules:
 
 ## Open questions
 - What food is for: market, villagers, your own bakery or tavern, a recipe collection?
-- How long an in-game day lasts in real time.
 - Which bread-chain steps to keep hands-on.
 - Progression and unlocks.
