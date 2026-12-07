@@ -23,16 +23,39 @@ Harvest wheat with a scythe → process it → bake bread. (The processing steps
 - A missed window only resets the flow quietly. Nothing is punished.
 - Feedback for each swing: wind-up, a quick sweep, a small hit pause on contact, a slight camera nudge, many stalks falling at once, a varied *shhk* sound, and a burst of chaff.
 
-### Collection: straight to inventory
-Cut wheat goes into the inventory automatically, with no gathering step. The collection itself still has feedback: golden motes fly toward the player and a counter ticks up with a soft sound.
+### Collection: bundles that get vacuumed up
+- Cut stalks fall and gather into small **bundles (sheaves)** that drop onto the ground with a soft thump and a little bounce.
+- After a short settle (about 0.3–0.6 s), bundles in range **pull toward the player** along an arc, popping in one after another with rising pitch, and a counter ticks up.
+- No manual pickup. Walking through a cleared row collects everything in a satisfying cascade.
+- The pickup radius can grow as an upgrade later.
 
 ### Field size
 Start with small plots. Grow toward huge rolling fields later. Wheat must be GPU-instanced (MultiMesh + shader) from day one so it can scale.
 
-### Regrowth: proposed, not yet confirmed
-The field regrows while the player is processing and baking, so the next harvest is ready when they return. Fantasy explanation: a field shrine or spirit blesses the soil. Regrowth is visible: green shoots rise and ripen to gold.
+### Regrowth: in-game days, per field
+- Each field has its own regrowth time in in-game days. The user's target is **7 days** for fields once the game has plenty to do.
+- Players can **sleep to skip days**. Sleeping is always optional and never required.
+- Regrowth is visible in stages (shoots → green → gold), so walking past a field shows its progress.
+- **Proposed:** the starter plot regrows faster (about 1 day), because early on there is little else to do. Longer regrowth comes with bigger fields and more activities. Not yet confirmed.
+- Fantasy flavor: a field shrine or spirit blesses the soil.
+
+### Mini-game rules
+Every mini-game (bread making and anything added later) follows these rules:
+1. **Readable from the object.** A real medieval action with an obvious motion, never an abstract puzzle.
+2. **Easy floor, optional mastery.** Anyone can finish it. Doing it well gives a small bonus such as quality, looks or a chime.
+3. **No failure.** Results are "good" or "great", never ruined.
+4. **Short and tactile.** A few seconds of hands-on fun with strong audio and visual feedback.
+5. **Can be automated later.** Upgrades such as a watermill can take over a step once the player has mastered it.
+
+### Proposed bread chain (not yet confirmed)
+- **Threshing:** beat sheaves with a flail in rhythm, and grain spills out.
+- **Milling:** turn a hand quern by circling the mouse, and flour pours out.
+- **Kneading:** push and fold dough with the mouse, and it visibly deforms.
+- **Shaping:** choose a loaf shape (round, braid, baguette, and more later).
+- **Baking:** slide the loaf into the oven and pull it out as the crust turns golden. Bread can't burn; perfect timing gives a "golden" loaf.
 
 ## Open questions
-- Processing chain: which steps, and how hands-on each one is.
+- How long an in-game day lasts in real time.
+- Which bread-chain steps to keep hands-on.
 - Progression and unlocks.
 - What bread is used for: selling, villagers, a bakery, collection?
