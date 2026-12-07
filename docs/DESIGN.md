@@ -52,6 +52,13 @@ Start with small plots. Grow toward huge rolling fields later. Wheat must be GPU
 - **Recipes** combine ingredients from several loops (for example berry jam + bread → jam bun; fish + dough → fish pie), so every loop makes the others more valuable.
 - **Food should look delicious:** steam, glossy crust, warm lighting, and a recipe book that fills up as a collection.
 
+### Economy and progression
+- **Early game:** bread is sold for coin. Berries are the first add-in (berry bread), so foraging feeds bread straight away.
+- **Proposed early selling: a bread stall at the cottage.** The player sets out loaves, and passing villagers buy them over the day while the player does other things. Sales are relaxed, with no haggling or time pressure. The stall teaches the tavern idea in miniature.
+- **Later: run your own tavern.** The player builds their own menu from what they've made and sells dishes. The tavern grows and upgrades over time. Bread becomes an ingredient in other recipes.
+- **Tavern rules (proposed):** no rush or timers, and no customers leaving unhappy. The player stocks the menu before opening. Customers order from stock. More variety and better quality bring more guests and bigger tips.
+- **Fishing:** undecided. Proposal: hold it back until the tavern, where fish stew in a bread bowl or fish pie make it fit the bread identity.
+
 ### Release scope tiers (proposed)
 1. **Prototype:** scythe harvesting in a small field.
 2. **Vertical slice:** harvesting + the bread chain + fishing + foraging + about 10 recipes, at polished quality.
@@ -82,6 +89,5 @@ Every mini-game (bread making and anything added later) follows these rules:
 - **Baking:** slide the loaf into the oven and pull it out as the crust turns golden. Bread can't burn; perfect timing gives a "golden" loaf.
 
 ## Open questions
-- What food is for: market, villagers, your own bakery or tavern, a recipe collection?
 - Which bread-chain steps to keep hands-on.
 - Progression and unlocks.
