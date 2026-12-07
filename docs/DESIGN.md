@@ -80,4 +80,3 @@ Every mini-game (bread making and anything added later) follows these rules:
 - How long an in-game day lasts in real time.
 - Which bread-chain steps to keep hands-on.
 - Progression and unlocks.
-- What bread is used for: selling, villagers, a bakery, collection?
