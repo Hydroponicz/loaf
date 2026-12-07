@@ -1,6 +1,10 @@
 # Loaf: Design Document (living)
 
+## Vision
+A chill, cozy life game made of several gathering and cooking loops that feed each other. Everything leads back to **gathering ingredients and making delicious food**. Wheat, the scythe and bread are the game's identity and its central loop. The other activities add ingredients and variety.
+
 ## Pillars
+0. **Everything becomes food.** Every activity yields ingredients, and recipes combine them.
 1. **Cozy, no pressure.** No fail states, timers, energy bars or punishment.
 2. **Harvesting must feel addicting.** The scythe is the heart of the game.
 3. **Simple to pick up, with room to master.** The basic action is easy. Rhythm adds depth for players who want it.
@@ -39,6 +43,23 @@ Start with small plots. Grow toward huge rolling fields later. Wheat must be GPU
 - **Proposed:** the starter plot regrows faster (about 1 day), because early on there is little else to do. Longer regrowth comes with bigger fields and more activities. Not yet confirmed.
 - Fantasy flavor: a field shrine or spirit blesses the soil.
 
+### Loop web (proposed)
+- **Hub:** wheat → flour → bread and dough, the base of most recipes.
+- **Early side activities (fill time while fields regrow):**
+  - Fishing (river or pond): fish for fish pies, smoked fish on bread, and similar dishes.
+  - Foraging: berries, mushrooms, herbs and wild honey, for jam, filled breads and seasonings.
+- **Later candidates:** chickens/eggs, a dairy goat (milk, butter, cheese), an orchard, a herb or vegetable garden, beekeeping, a cider press.
+- **Recipes** combine ingredients from several loops (for example berry jam + bread → jam bun; fish + dough → fish pie), so every loop makes the others more valuable.
+- **Food should look delicious:** steam, glossy crust, warm lighting, and a recipe book that fills up as a collection.
+
+### Release scope tiers (proposed)
+1. **Prototype:** scythe harvesting in a small field.
+2. **Vertical slice:** harvesting + the bread chain + fishing + foraging + about 10 recipes, at polished quality.
+3. **1.0 / Early Access:** more loops, bigger fields, and progression.
+
+### Fishing (proposed rules)
+Cozy, not stressful: no snapping lines or fish escaping. Cast, wait for a gentle bite cue, then a short, readable reel-in. Good timing gives a better catch, never a failed one.
+
 ### Mini-game rules
 Every mini-game (bread making and anything added later) follows these rules:
 1. **Readable from the object.** A real medieval action with an obvious motion, never an abstract puzzle.
@@ -55,6 +76,7 @@ Every mini-game (bread making and anything added later) follows these rules:
 - **Baking:** slide the loaf into the oven and pull it out as the crust turns golden. Bread can't burn; perfect timing gives a "golden" loaf.
 
 ## Open questions
+- What food is for: market, villagers, your own bakery or tavern, a recipe collection?
 - How long an in-game day lasts in real time.
 - Which bread-chain steps to keep hands-on.
 - Progression and unlocks.
